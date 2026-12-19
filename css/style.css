@@ -240,7 +240,7 @@ p{
     padding-top: 48px;
     padding-bottom: 48px;
 }
-.footer.container{
+.footer .container{
     display: flex;
     justify-content: space-between;
 }
